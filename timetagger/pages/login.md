@@ -41,7 +41,9 @@ async function login(payload, silent) {
         tools.set_auth_info_from_token(token);
         el.innerText = "Token exchange succesful";
         let state = tools.url2dict(location.hash);
-        location.replace(state.page || "./app/");
+        let page = new URL(state.page || "./app/", location.href);
+        if (page.origin !== location.origin) { page = new URL("./app/", location.href); }
+        location.replace(page.href);
     }
 }
 
