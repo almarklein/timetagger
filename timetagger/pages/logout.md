@@ -8,7 +8,9 @@ async function logout() {
     await tools.logout();
 
     let state = tools.url2dict(location.hash);
-    location.replace(state.page || "./");
+    let page = new URL(state.page || "./", location.href);
+    if (page.origin !== location.origin) { page = new URL("./", location.href); }
+    location.replace(page.href);
 }
 
 window.addEventListener('load', logout);
