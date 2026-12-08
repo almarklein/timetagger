@@ -12,7 +12,7 @@ interactive user experience and powerful reporting.
 * Docs: https://timetagger.readthedocs.io
 * CLI tool: https://github.com/almarklein/timetagger_cli
 * [TimeTagger_VSCodeExtension](https://github.com/Yamakaze-chan/TimeTagger_VSCodeExtension) (3d party)
-
+* macOS menu bar app [TimeTaggerToggle](https://github.com/tammoippen/TimeTaggerToggle) (3d party)
 
 ## Introduction
 
